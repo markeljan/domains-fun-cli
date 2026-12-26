@@ -1,0 +1,14 @@
+{
+  "name": "domains-fun-cli",
+  "version": "1.2.0",
+  "description": "Command-line client for domains.fun research, one-time OAuth access and reviewed local imports.",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://domains.fun/developers#cli",
+  "bin": {
+    "domains-fun": "bin/domains-fun.cjs"
+  },
+  "engines": {
+    "node": ">=22.14"
+  }
+}
